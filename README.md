@@ -1,4 +1,4 @@
-Pizza Order System – Windows Forms (.NET)
+<h1>Pizza Order System – Windows Forms (.NET)</h1>
 
 A desktop pizza ordering application built using C# and Windows Forms (.NET).
 The system allows users to build their own pizza by selecting the size, toppings, crust type, and dining option while the application calculates the total price dynamically.
@@ -8,16 +8,16 @@ The system allows users to build their own pizza by selecting the size, toppings
 
 This project was developed while learning Windows Forms GUI development and event-driven programming in C#.
 
- Features
+<h3>Features</h3>
 
 The application allows the user to:
 
-Choose pizza size
+<h4>Choose pizza size</h4>
 Small
 Medium
 Large
 
- Select toppings
+<h4>Select toppings</h4>
 
 Extra Cheese
 Mushrooms
@@ -26,12 +26,12 @@ Onion
 Olives
 Green Peppers
 
- Choose crust type
+<h4>Choose crust type</h4>
 
 Thin crust
 Thick crust
 
- Select where to eat
+<h4>Select where to eat</h4>
 
 Eat In
 Take Out
@@ -41,7 +41,7 @@ Take Out
  Confirm order with a confirmation message
  Show an estimated preparation time for the order.
 
- Concepts Practiced
+<h3>Concepts Practiced</h3>
 
 This project helped practice several important C# and Windows Forms concepts:
 
@@ -54,7 +54,7 @@ Form resetting and default initialization
 MessageBox confirmations
 Working with DateTime
 
- How the Application Works
+<h3>How the Application Works</h3>
 
 1️ The user selects the pizza size.
 2️ The user chooses toppings (each topping adds an extra cost).
@@ -63,8 +63,7 @@ Working with DateTime
 5️ The application updates the order summary and total price automatically.
 6️ When clicking Order Pizza, the system confirms the order and shows an estimated ready time.
 
-
- Pricing Logic
+<h3>Pricing Logic</h3>
 
 Base prices:
 
@@ -82,12 +81,12 @@ Additional cost:
 Thick crust adds extra cost.
 The system dynamically updates the total price whenever the user changes any option.
 
- Technologies Used
+<h3>Technologies Used</h3>
 
-C#
-.NET Framework
-Windows Forms
+C#<br>
+.NET Framework<br>
+Windows Forms<br>
 
-Learning Purpose
+<h3>Learning Purpose</h3>
 
 This project was created to practice GUI programming in C# using Windows Forms, focusing on how user interface components interact with application logic to produce dynamic results.
